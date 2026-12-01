@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-30T00:05:37.824201-08:00",
+  "generated_at": "2026-12-01T00:05:40.972994-08:00",
   "totals": {
-    "cost": 7635.6,
-    "turns": 46284,
+    "cost": 7658.77,
+    "turns": 46378,
     "commits": 234,
     "first_day": "2026-04-07",
-    "last_day": "2026-11-30",
-    "days_active": 218,
-    "input_tokens": 27659982,
-    "output_tokens": 20246606,
-    "cache_read": 5586048226,
+    "last_day": "2026-12-01",
+    "days_active": 219,
+    "input_tokens": 27686716,
+    "output_tokens": 20286093,
+    "cache_read": 5597037567,
     "cost_by_project": {
-      "unattributed": 2437.34,
-      "bites": 1935.03,
+      "unattributed": 2445.28,
+      "bites": 1935.07,
       "masterclass": 1035.82,
       "tinkerybot": 654.8,
-      "workspace-infra": 430.91,
-      "ai-tinkery-library": 370.71,
+      "workspace-infra": 439.14,
+      "ai-tinkery-library": 377.66,
       "workspace-knowledge": 261.02,
       "tinkery-comic-con": 186.6,
       "ai-tinkery-chatbot": 180.01,
@@ -24,13 +24,13 @@
       "healthlog": 0.39
     },
     "turns_by_project": {
-      "unattributed": 26619,
+      "unattributed": 26660,
       "ai-tinkery-chatbot": 985,
-      "workspace-infra": 2788,
-      "ai-tinkery-library": 1806,
+      "workspace-infra": 2813,
+      "ai-tinkery-library": 1832,
       "tinkerybot": 2551,
       "workspace-knowledge": 892,
-      "bites": 4556,
+      "bites": 4558,
       "masterclass": 6150,
       "bites-paper": 870,
       "tinkery-comic-con": 453,
@@ -482,16 +482,16 @@
     },
     {
       "week": "2026-W49",
-      "cost": 0.3,
-      "turns": 1,
+      "cost": 23.47,
+      "turns": 95,
       "commits": 0,
-      "cost_per_turn": 0.2988,
-      "days_active": 1,
+      "cost_per_turn": 0.247,
+      "days_active": 2,
       "first_day": "2026-11-30",
-      "last_day": "2026-11-30",
-      "input_tokens": 124,
-      "output_tokens": 263,
-      "cache_read": 0
+      "last_day": "2026-12-01",
+      "input_tokens": 26858,
+      "output_tokens": 39750,
+      "cache_read": 10989341
     }
   ],
   "days": [
@@ -14271,16 +14271,68 @@
     {
       "day": "2026-11-30",
       "week": "2026-W49",
-      "cost": 0.2988,
-      "turns": 1,
-      "cost_per_turn": 0.2988,
-      "cache_read": 0,
-      "cache_write": 28731,
-      "input_tokens": 124,
-      "output_tokens": 263,
+      "cost": 23.1457,
+      "turns": 93,
+      "cost_per_turn": 0.2489,
+      "cache_read": 10960559,
+      "cache_write": 1972721,
+      "input_tokens": 26611,
+      "output_tokens": 39207,
+      "session_count": 13,
+      "hourly_cost": [
+        0.8272,
+        0,
+        0,
+        0,
+        0.455,
+        0,
+        0,
+        0,
+        0.443,
+        0.3814,
+        0.6747,
+        0,
+        0.4708,
+        0,
+        0,
+        0,
+        12.4114,
+        5.8953,
+        0,
+        0,
+        1.4039,
+        0.1831,
+        0,
+        0
+      ],
+      "commits_by_project": {},
+      "commit_count": 0,
+      "cost_by_project": {
+        "workspace-infra": 8.2112,
+        "bites": 0.0403,
+        "unattributed": 7.9438,
+        "ai-tinkery-library": 6.9504
+      },
+      "turns_by_project": {
+        "workspace-infra": 24,
+        "bites": 2,
+        "unattributed": 41,
+        "ai-tinkery-library": 26
+      }
+    },
+    {
+      "day": "2026-12-01",
+      "week": "2026-W49",
+      "cost": 0.3211,
+      "turns": 2,
+      "cost_per_turn": 0.1606,
+      "cache_read": 28782,
+      "cache_write": 29166,
+      "input_tokens": 247,
+      "output_tokens": 543,
       "session_count": 1,
       "hourly_cost": [
-        0.2988,
+        0.3211,
         0,
         0,
         0,
@@ -14308,10 +14360,10 @@
       "commits_by_project": {},
       "commit_count": 0,
       "cost_by_project": {
-        "workspace-infra": 0.2988
+        "workspace-infra": 0.3211
       },
       "turns_by_project": {
-        "workspace-infra": 1
+        "workspace-infra": 2
       }
     }
   ]
