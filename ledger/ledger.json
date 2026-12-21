@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-20T00:05:38.251255-08:00",
+  "generated_at": "2026-12-21T00:05:33.919997-08:00",
   "totals": {
-    "cost": 8306.55,
-    "turns": 48359,
+    "cost": 8308.26,
+    "turns": 48394,
     "commits": 234,
     "first_day": "2026-04-07",
-    "last_day": "2026-12-20",
-    "days_active": 238,
-    "input_tokens": 27855730,
-    "output_tokens": 21253629,
-    "cache_read": 5873523479,
+    "last_day": "2026-12-21",
+    "days_active": 239,
+    "input_tokens": 27855812,
+    "output_tokens": 21263056,
+    "cache_read": 5874369646,
     "cost_by_project": {
-      "unattributed": 2963.27,
-      "bites": 1935.62,
+      "unattributed": 2963.84,
+      "bites": 1935.64,
       "masterclass": 1039.24,
       "tinkerybot": 672.12,
-      "workspace-infra": 515.65,
+      "workspace-infra": 516.77,
       "ai-tinkery-library": 401.19,
       "workspace-knowledge": 261.02,
       "tinkery-comic-con": 195.06,
@@ -24,13 +24,13 @@
       "healthlog": 0.39
     },
     "turns_by_project": {
-      "unattributed": 27983,
+      "unattributed": 28002,
       "ai-tinkery-chatbot": 985,
-      "workspace-infra": 3168,
+      "workspace-infra": 3182,
       "ai-tinkery-library": 1890,
       "tinkerybot": 2731,
       "workspace-knowledge": 892,
-      "bites": 4614,
+      "bites": 4616,
       "masterclass": 6156,
       "bites-paper": 887,
       "tinkery-comic-con": 468,
@@ -508,16 +508,29 @@
     },
     {
       "week": "2026-W51",
-      "cost": 159.8,
-      "turns": 416,
+      "cost": 161.38,
+      "turns": 450,
       "commits": 0,
-      "cost_per_turn": 0.3841,
+      "cost_per_turn": 0.3586,
       "days_active": 7,
       "first_day": "2026-12-14",
       "last_day": "2026-12-20",
-      "input_tokens": 926,
-      "output_tokens": 162207,
-      "cache_read": 64366670
+      "input_tokens": 1004,
+      "output_tokens": 171363,
+      "cache_read": 65212837
+    },
+    {
+      "week": "2026-W52",
+      "cost": 0.13,
+      "turns": 1,
+      "commits": 0,
+      "cost_per_turn": 0.1267,
+      "days_active": 1,
+      "first_day": "2026-12-21",
+      "last_day": "2026-12-21",
+      "input_tokens": 4,
+      "output_tokens": 271,
+      "cache_read": 0
     }
   ],
   "days": [
@@ -15317,16 +15330,66 @@
     {
       "day": "2026-12-20",
       "week": "2026-W51",
-      "cost": 0.1363,
-      "turns": 2,
-      "cost_per_turn": 0.0682,
-      "cache_read": 24272,
-      "cache_write": 24627,
-      "input_tokens": 6,
-      "output_tokens": 536,
+      "cost": 1.7169,
+      "turns": 36,
+      "cost_per_turn": 0.0477,
+      "cache_read": 870439,
+      "cache_write": 287129,
+      "input_tokens": 84,
+      "output_tokens": 9692,
+      "session_count": 9,
+      "hourly_cost": [
+        0.4114,
+        0,
+        0,
+        0,
+        0.231,
+        0,
+        0,
+        0,
+        0.2296,
+        0,
+        0,
+        0,
+        0.2246,
+        0,
+        0,
+        0,
+        0.2328,
+        0,
+        0.153,
+        0,
+        0.2344,
+        0,
+        0,
+        0
+      ],
+      "commits_by_project": {},
+      "commit_count": 0,
+      "cost_by_project": {
+        "workspace-infra": 1.1259,
+        "bites": 0.0214,
+        "unattributed": 0.5696
+      },
+      "turns_by_project": {
+        "workspace-infra": 15,
+        "bites": 2,
+        "unattributed": 19
+      }
+    },
+    {
+      "day": "2026-12-21",
+      "week": "2026-W52",
+      "cost": 0.1267,
+      "turns": 1,
+      "cost_per_turn": 0.1267,
+      "cache_read": 0,
+      "cache_write": 24257,
+      "input_tokens": 4,
+      "output_tokens": 271,
       "session_count": 1,
       "hourly_cost": [
-        0.1363,
+        0.1267,
         0,
         0,
         0,
@@ -15354,10 +15417,10 @@
       "commits_by_project": {},
       "commit_count": 0,
       "cost_by_project": {
-        "workspace-infra": 0.1363
+        "workspace-infra": 0.1267
       },
       "turns_by_project": {
-        "workspace-infra": 2
+        "workspace-infra": 1
       }
     }
   ]
